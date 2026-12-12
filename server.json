@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.robbleee/pluraterra",
+  "title": "Pluraterra Prosperity Atlas",
+  "description": "Compare living conditions across countries and European regions using dated, source-linked evidence.",
+  "repository": {"url":"https://github.com/robbleee/pluraterra-mcp","source":"github"},
+  "version": "1.0.0",
+  "websiteUrl": "https://www.pluraterra.com/developers/assistants/",
+  "remotes": [{"type":"streamable-http","url":"https://www.pluraterra.com/mcp"}]
+}
